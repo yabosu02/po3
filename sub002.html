@@ -1,0 +1,688 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8"/>
+	<title>카카오파머</title>
+	<link rel="stylesheet" type="text/css" href="fonta/css/font-awesome.min.css">
+	<link href="https://fonts.googleapis.com/css?family=Monoton|Play" rel="stylesheet">
+<style type="text/css">
+@import url(https://cdn.rawgit.com/openhiun/hangul/14c0f6faa2941116bb53001d6a7dcd5e82300c3f/nanumbarungothic.css);
+*{margin:0; padding:0;}
+img,fieldset{border:0;}
+.hidd{width:0; height:0; line-height:0; position:absolute; left:-99999px;}
+li{list-style-type:none;}
+a{text-decoration:none;}
+.yellow{color:#ffcd00;}
+
+body{font-family:"Nanum Barun Gothic","Malgun Gothic"; font-size:16px; color:#333; background-color:#eee;}
+
+div#wrapper{width:1920px; margin:0 auto; background-color:#fff;	position:relative; bottom:0; overflow:hidden;}
+
+/*-------------탑 메뉴*/
+header{width:1920px; height:62px; position:fixed; top:0; left:0; z-index:9999; opacity:0.9; background-color:#fff; box-shadow:1px 1px 10px #ccc;}
+div#headerr
+	{width:1200px; height:62px; margin:0 auto;
+	box-sizing:border-box; overflow:hidden;
+	position:relative; 
+	}
+h1 a{display:block; width:45px; height:49px; background:url("images/top_logo.png") no-repeat;  float:left; margin:5px 170px 0px 15px;}
+ul#navL{position:relative;}
+ul#navL li{float:left;}
+ul#navL li a
+	{float:left; color:#666; font-size:1em; letter-spacing:-1; font-weight:bold;
+	padding:14px 0; margin-top:10px; margin-right:67px;}
+ul#navL li a:hover{border-bottom:5px solid #ffcd00;}
+ul#navR
+	{position:absolute; right:0px;}
+ul#navR li
+	{float:left; margin-top:27px; color:#666;}
+ul#navR li a
+	{display:inline-block; vertical-align:top;
+	font-size:0.765em; color:#666; font-weight:bold;}
+ul#navR li a:hover{color:#999;}
+ul#navR li span{margin:0 8px;}
+ul#navR li i{margin-right:8px;}
+/*-----------------------------------------*/
+
+
+/*공중에 띄우는 애들&섹션1*/
+section#one{width:1200px; margin:0px auto; margin-top:62px; position:relative;}
+
+div#circle
+	{width:930px; height:930px; position:absolute; top:635px; right:-360px; background:url("images/circul.png") no-repeat;
+	opacity:0.5;	z-index:10;
+	transition:all 1s;}
+div#circle:hover{opacity:0.1;}
+
+h2{width:164px; height:22px; margin:30px auto; padding-top:30px;}
+div.MvTxt
+	{width:1200px; height:675px;
+	background:#000; color:#fff; 
+	position:absolute; top:82px; text-align:center; box-sizing:border-box; padding-top:210px; line-height:200%; font-size:18px;
+	opacity:0.5; transition:all 0.5s;}
+div.MvTxt:hover
+	{background:none; opacity:1;}
+div.MvTxt i{font-size:116px; margin:25px 0;}
+div.MvTxt a{color:#fff;}
+div.MvTxt:hover a{ color:#333; text-shadow:0px 0px 10px #fff;}
+
+
+/*중간메뉴*/
+div.yuche
+	{width:1920px; height:983px; background:url("images/yuche.jpg") no-repeat; position:absolute; top:1200px; z-index:5;}
+
+section#two
+	{position:relative; z-index:11; width:1200px; margin:0 auto;
+	padding-top:145px;}
+div.yBox
+	{width:470px; height:455px; box-sizing:border-box;
+	margin:0px 135px;
+	position:relative; padding:45px 0; color:#333; text-align:center; font-size:14px;
+	border:20px solid #ffcd00;
+	opacity:0.9; box-shadow:5px 5px 15px rgba(0,0,0,0.5);
+	cursor:pointer;}
+	
+		h3
+			{font-size:35px; color:#333; margin-bottom:35px;}
+		div.yBox p
+			{line-height:120%; color:#000;}
+		div.Sicon
+			{position:absolute; bottom:5px; right:-90px; transform:rotate(90deg);}
+		div.Sicon i
+			{text-shadow:0px 0px 5px rgba(0,0,0,1);
+			color:#fff; font-size:30px; vertical-align:top;
+			margin:0 5px; margin-left:8px;
+			transition:all 0.2s;}
+		div.Sicon i:hover{transform:scale(0.8);}
+		div.Sicon img{transition:all 0.2s;}
+		div.Sicon img:hover{transform:scale(0.8);}
+
+				/*---작은 메뉴--*/
+		div.sMenu
+			{position:absolute;
+			width:550px; height:215px; 
+			background:url("images/paperBg.png") no-repeat left top; opacity:1; box-sizing:border-box;
+			 text-align:left; padding-left:63px;
+			right:0px; top:0; opacity:0;
+			transition:all 0.5s;}
+			
+		div.yBox:hover div.sMenu
+			{opacity:1; right:-573px; top:0;}
+		
+		div.sMenu ul
+			{margin-top:67px; color:#666;}
+		div.sMenu ul li
+			{float:left; margin-right:23px;}
+		div.sMenu ul li a
+			{float:left; font-size:19px; 
+			color:#666; text-shadow:0px 0px 15px rgba(0,0,0,0.3);
+			transition:all 0.3s;}
+		div.sMenu ul li a:hover
+			{text-shadow:3px 3px 5px rgba(0,0,0,0.5); color:#333;}
+	
+		div.sMenu div
+			{clear:both; padding-top:30px;}
+		div.sMenu div a
+			{float:left; background-color:#ffcd00; color:#333;
+			padding:8px 11px 5px 12px; border-radius:20px;
+			font-size:12px; margin-right:15px;
+			transition:all 0.2s;}
+		div.sMenu div a:hover
+			{color:#ffcd00; background:#333;}
+		div.sMenu div p{font-size:12px;}
+		
+		div.sMenu ol
+			{float:right; margin-right:70px; margin-top:23px;}
+		div.sMenu ol li{float:left;}
+		div.sMenu ol li span{margin:0 5px;}
+		div.sMenu ol li a{float:left; font-size:12px; color:#666;}
+/*------------------------------------------*/
+
+/*-------3번째 섹션-----------------------*/
+section#three
+	{
+	width:1200px; margin:0 auto; padding-top:305px;
+	position:relative; z-index:55;}
+section#three:after{content:""; display:block; clear:both;}
+
+div.wBox
+	{float:left; width:373px; height:530px;
+	background-color:rgba(255,255,255,0.9); margin-right:40px;
+	text-align:center;
+	border-radius:20px;
+	position:relative;
+	box-shadow:15px 15px 0px rgba(0,0,0,0.3);}
+div.wBox:nth-child(3){margin-right:0;}
+	
+	div.wBox img
+		{border-radius:50%; opacity:1;
+		position:absolute;
+		width:300px;
+		left:50%; margin-left:-150px;
+		top:-150px;}
+	div.wBox div.imgB
+		{width:300px; height:300px; border-radius:50%; box-sizing:border-box;
+		position:absolute;
+		left:50%; margin-left:-150px;
+		top:-150px;
+		border:30px solid rgba(255,255,255,0.7);
+		box-shadow:0px 0px 15px rgba(0,0,0,0.8);
+		transition:all 0.5s;}
+	div.wBox div.imgB:hover
+		{border-color: rgba(255,255,255,0.9);
+		box-shadow:0px 0px 15px rgba(0,0,0,0.3);}
+		
+		div.wBox h4
+			{margin-top:150px; font-size:21px; word-spacing:2px; font-weight:normal; color:#333;
+			line-height:160%;}
+		div.wBox p
+			{color:#999; margin:30px 0;}
+		div.wBox i.fa-quote-left
+			{position:absolute; font-size:40px; color:#746549;
+			left:31px; top:150px; opacity:0.8;}
+		div.wBox a
+			{font-size:14px; color:#333; border:1px solid #333;
+			display:block; width:132px; height:34px;
+			margin:0 auto; line-height:34px;
+			border-radius:25px;
+			transition:all 0.2s;}
+		div.wBox a i
+			{margin-left:20px; color:#ccc; font-weight:bold;
+			font-size:20px; vertical-align:middle;
+			padding-bottom:3px;
+			}
+			
+		div.wBox a:hover
+			{background:#ffcd00; border-color:#ffcd00;
+			box-shadow:0px 0px 15px rgba(0,0,0,0.3);}
+		div.wBox a:hover i{animation:ArrowMR 1s infinite; color:#666;}
+			
+			@keyframes ArrowMR
+				{
+				0%{transform:translateX(0px);}
+				50%{transform:translateX(-10px);}
+				100%}{transform:translateX(0px);}
+				}
+/*-----------------------------------------------------*/
+
+/*--------섹션4...................기울이기.....---------*/
+section#four{width:1920px; position:relative;margin:0 auto;}
+section#four:after{content:""; display:block; clear:both;}
+
+div.angle
+	{width:1920px; position:relative; top:-155px;
+	z-index:50;
+	transform:skewY(-4.7deg);
+	
+	}
+div.angle:after{content:""; display:block; clear:both;}
+div.fContent
+	{width:1200px; margin:0 auto;
+	transform:skewY(4.7deg);
+	overflow:hidden;}
+/*div.fContent:after{content:""; clear:both; display:block;}*/
+
+	div.a1
+		{background:linear-gradient(to bottom,#fff,#f2f2f3);
+		padding-top:190px;}
+	div.fTitle i.fa-share-alt
+		{font-size:26px; color:#666; margin-bottom:18px;
+		transition:all 0.1s;}
+	div.fTitle i.fa-share-alt:hover
+		{transform:scale(1.3); opacity:0.5;}
+	div.fTitle p
+		{font-size:14px; color:#666;}
+	div.fTitle p.bigger
+		{font-weight:bold; font-size:30px; margin:10px 0; color:#444; text-shadow:0px 0px 1px; rgba(0,0,0,0.3);}
+	div.fTitle a.btn
+		{display:inline-block; width:165px; height:40px;	color:#444; font-size:14px; text-align:center;
+		border:1px solid #444; line-height:40px;
+		border-radius:25px;
+		margin-top:15px; margin-right:13px;
+		transition:all 0.2s;}
+	div.fTitle a.btn:hover
+		{background:#444; color:#ffcd00; opacity:0.8;}
+	div.fTitle img
+		{margin-top:40px; transition:all 0.3s;
+		margin-bottom:80px;}
+	div.fTitle img:hover
+		{transform:translate(5px,-5px);}
+		
+		div.a2 div.fContent,div.a3 div.fContent
+			{padding-top:130px;}
+		div.a2
+			{background:linear-gradient(to bottom,#ff7200,#ff5700);}
+		div.a3
+			{background:linear-gradient(to bottom,#ffcd00,#ffad01);}
+	
+	div.fQuot
+		{position:absolute; width:310px;
+		bottom:0px; left:50%; margin-left:-105px;
+		text-align:center; line-height:180%; font-size:14px; font-family:"바탕","Batang"; color:#333;
+		}
+		
+		div.fQuot i.fa-quote-left
+			{opacity:0.8; font-size:60px;
+			margin-bottom:30px;}
+		div.fQuot i.fa-angle-double-down
+			{color:#fff; text-shadow:3px 5px 5px rgba(0,0,0,0.5); font-size:100px; margin-top:140px; margin-bottom:45px;
+			animation:ArrowD 1.3s infinite;}
+		
+		@keyframes ArrowD
+			{
+			0%{transfrom:translateY(0px); opacity:1;}
+			50%{transform:translateY(45px); opacity:0.1;}
+			100%{transform:translateY(1px); opacity:1;}
+			}
+	
+	div.fGraph
+		{position:absolute; right:0; bottom:35px;
+		width:330px;
+		 transform:skewY(-4.7deg);
+		 overflow:hidden;
+		}
+		
+		div.fGraph div.graph
+			{float:left; text-align:center;
+			transform:skewY(4.7deg);}
+		div.fGraph div.graph span
+			{font-size:14px;}
+		
+			div.fGraph:hover div.graph span
+				{animation:blinks 10s infinite;}
+			
+		div.fGraph div.graph div.gBg
+			{width:42px; margin:0 auto; background:#111; opacity:0.8;
+			height:475px;
+			transform:skewY(-30deg);
+			margin-bottom:-20px;
+			margin-top:20px;}
+		div.fGraph div.graph div.gBg div.gBgY
+			{width:42px; height:375px; background:#ffcd00;
+			position:absolute; bottom:0;
+			}
+		div.fGraph:hover div.graph div.gBg div.gBgY
+			{animation:Gpopup 5s infinite;}
+		
+		
+			@keyframes blinks
+				{
+				0%{color:#333;}
+				5%{color:#fff;}
+				10%{color:#333;}
+				15%{color:#fff;}
+				20%{color:#333;}
+				60%{color:#333;}
+				100%{color:#333;}
+				}
+			@keyframes Gpopup
+				{
+				0%{transform:translateY(475px);}
+				5%{transform:translateY(-10px);}
+				10%{transform:translateY(250px)}
+				15%{transform:translateY(-10px);}
+				20%{transform:translateY(50px);}
+				25%{transform:translateY(-2px);}
+				100%{transform:translateY(0px);}
+				}
+		
+		
+		div.fGraph div.fCpic
+			{transform:skewY(4.7deg);
+			text-align:center; font-size:14px;}
+		div.fGraph div.fCpic p
+			{line-height:140%;
+			margin:20px 0;}
+		div.fGraph div.fCpic p span
+			{font-size:20px;font-weight:bold; font-family:arial; padding:0 5px 0 3px;}
+		div.fGraph div.fCpic p span.hvB
+			{transition:all 0.2s;}
+		div.fGraph div.fCpic p span.hvB:hover
+			{background-color:#333;}
+		div.fGraph div.fCpic img
+			{border-radius:50%;
+			transition:all 0.5s 0.3s;}
+		div.fGraph:hover div.fCpic img
+			{box-shadow:3px 5px 15px rgba(0,0,0,0.5);}
+/*------------------------*/
+
+/*맛있는 소식------*/
+	div#delicious
+		{width:320px; text-align:center;
+		margin:0px auto; color:#999; font-size:14px;
+		margin-bottom:100px;}
+	div#delicious a
+		{display:block; margin:30px auto;
+		width:196px;
+		background:#ffcd00; border-radius:25px;
+		color:#333; padding:10px 0px 5px 0;
+		transition:all 0.1s;
+		}
+	div#delicious a img
+		{vertical-align:top; padding-right:10px; margin-top:-3px;}
+	div#delicious a:hover
+		{transform:translate(3px,5px); opacity:0.8;}
+		
+/*---------------*/
+
+/*-----푸터*/
+footer
+	{clear:both;background:#585858; position:relative;
+	width:1920px; margin:0px auto; padding:50px 0 57px 0; box-sizing:border-box; }
+footer:after{content:""; display:block; clear:both;}
+footer div#fter
+	{width:1200px; margin:0px auto; position:relative;}
+address{width:380px; font-style:normal; color:#ccc; font-size:0.750em; margin-top:23px; line-height:180%;}
+address a{color:#ccc;}
+
+div#fter>ul
+	{position:absolute; right:0; bottom:0;
+	width:120px; text-align:center;}
+div#fter ul.site
+	{right:120px; border-right:1px solid #fff; font-size:0.750em;}
+div#fter ul.lang{font-size:0.760em;}
+div#fter>ul>li>a
+	{display:block; color:#ccc; width:120px;}
+	
+div#fter ul li ul.sub
+	{position:absolute; width:120px; bottom:-300px; opacity:0; transition:all 0.5s;}
+div#fter ul li ul.sub li
+	{float:left; width:120px;}
+div#fter ul li ul.sub li a
+	{display:block; width:120px; padding:10px 0; background:#fff; opacity:0.5; color:#666; border:1px solid #ccc;}
+div#fter ul li ul.sub li a:hover
+	{opacity:1; color:red;}
+div#fter>ul.site>li:hover>ul.sub
+	{bottom:15px; opacity:0.8}
+div#fter>ul.lang>li:hover>ul.sub
+	{bottom:15px; opacity:0.8}
+/*-----------------------------------------*/
+
+
+</style>
+</head>
+<body>
+<div id="wrapper">
+<header>
+	<div id="headerr">
+	<h1><a href="index.html"><span class="hidd">동반성장 카카오</span></a></h1>
+	<ul id="navL">
+		<li><a href="#">카카오의 동반성장</a></li>
+		<li><a href="index.html#동반확산">동반성장 확산활동</a></li>
+		<li><a href="sub001.html">파트너 지원 프로그램</a></li>
+		<li><a href="#">피트니스 채널</a></li>
+	</ul>
+	<ul id="navR">
+			<li><i class="fa fa-user" aria-hidden="true"></i><a href="#">파트너사 등록</a><span>|</span></li>
+			<li><i class="fa fa-television" aria-hidden="true"></i><a href="#">전자입찰</a></li>
+		</ul>
+	</div><!--headerr-->
+</header><!--탑 메뉴 끝-->	
+
+
+
+
+<!--동영상 컨텐츠-->
+<section id="one">
+	<div id="circle"><span class="hidd">circle</span></div><!--공중에 띄우는 애들-->
+	
+	<h2><img src="images/img_kakaofarmer.png"></h2>
+	<video src="images/kakao_farmer.mp4" width="1200px" autoplay muted loop></video>
+	<div class="MvTxt"><!--얘네도 보더값 줘보자..-->
+		<a href="#">자식처럼 키운 농산물을<br>
+		헐 값에 보내는 농가의 한숨 소리가 깊어집니다.<br>
+		<i class="fa fa-play-circle-o" aria-hidden="true"></i><br>
+		안심하고 먹을게 없다는<br>
+		어머니의 걱정스러운 말도 들립니다.<br></a>
+	</div>
+</section><!--------------------->
+
+<!--중간 메뉴-->
+<div class="yuche"><span class="hidd">배경 이미지</span></div>
+<section id="two">
+	<div class="yBox">
+		<h3>"<span class="yellow">희망</span>을 만났습니다."</h3>
+		<p>
+			카카오파머를 준비하면서 우리는 희망을 만났습니다.<br><br>
+			‘우리’가 먹을 정직한 작물을 생산하는 농부<br>
+			사라져가는 토종 종자를 지키는 생산자<br>
+			제대로 된 것만 생산하겠다는 고집스런 어린 농부<br>
+			장인 정신으로 대를 이어가는 젊은 아들<br><br>
+			이제 희망으로 밥상을 차려봅니다.<br><br>
+			제주의 따스한 햇살과<br>
+			미네랄 가득한 해풍을 받고 자라난 희망을<br>
+			안심하고 맛있게 드세요<br><br>
+			당신이 몰랐던 제주를 만나보세요
+		</p>
+		<div class="Sicon">
+			<a href="#"><img src="images/icons/kakao_story.png" alt="카카오스토리"></a>
+			<a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a>
+			<a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+		</div>
+	
+		<div class="sMenu">
+			<ul>
+				<li><a href="#">카카오파머 홈</a></li>
+				<li><a href="#">브랜드 소개</a></li>
+				<li><a href="#">파머 스토리</a></li>
+				<li><a href="#">공지사항</a></li>
+			</ul>
+			<div>
+				<a href="#">카카오톡에서 이용하기</a>
+				<p>카카오톡에서 이용하시면<br>편리하게 구매하실 수 있습니다.</p>
+			</div>
+			<ol>
+				<li><a href="#">이용안내</a><span>|</span></li>
+				<li><a href="#">입점신청</a></li>
+			</ol>
+		</div>
+	</div><!--yBox-->
+</section><!---두번째 끝-->
+
+<!--세번째 섹션-->
+<section id="three">
+	<div class="wBox">
+		<img src="images/farmer1_b.png" alt="이기승 농부님"><br>
+		<div class="imgB"><span class="hidd">이미지 흰 경계선</span></div>
+		<i class="fa fa-quote-left" aria-hidden="true"></i>
+		<h4>사라져가는<br>제주 백도라지의<br>우수성을 찾게 해 주었어요.</h4>
+		<p>도라지 도라지 백도라지,<br>이기승 농부님</p>
+		<a href="#">자세히 보기 <i class="fa fa-angle-right" aria-hidden="true"></i></a>
+	</div><!---->
+	<div class="wBox">
+		<img src="images/farmer3_b.png" alt="이귀경 농부님"><br>
+		<div class="imgB"><span class="hidd">이미지 흰 경계선</span></div>
+		<i class="fa fa-quote-left" aria-hidden="true"></i>
+		<h4>엄마의 정직한 마음으로<br>천천히 만들어 가는데<br>도움을 주셨어요.</h4>
+		<p>자연 그대로를 담은 소시지,<br>이귀경 농부님</p>
+		<a href="sub003.html">자세히 보기 <i class="fa fa-angle-right" aria-hidden="true"></i></a>
+	</div><!----->
+	<div class="wBox">
+		<img src="images/farmer2_b.jpg" alt="유도균 농부님"><br>
+		<div class="imgB"><span class="hidd">이미지 흰 경계선</span></div>
+		<i class="fa fa-quote-left" aria-hidden="true"></i>
+		<h4>제주로 귀경한 저에게<br>농부 여행의 기회를<br>주셨어요.</h4>
+		<p>유기농 구좌당근,<br>유도균 농부님</p>
+		<a href="#">자세히 보기 <i class="fa fa-angle-right" aria-hidden="true"></i></a>
+	</div><!----->
+</section><!---세번째 끝-->
+
+<!--- 네에번째애애애애애애애애 섹셔ㅑㄴ......---->
+<section id="four">
+	<div class="angle a1">
+	<div class="fContent">
+		<div class="fTitle">
+			<a href="#"><i class="fa fa-share-alt" aria-hidden="true"></i></a><br>
+			<p>동의보감 속 '천연 감기예방약' 제주의 검은 흙에 뿌리내린 백도라지</p>
+			<p class="bigger">기침날 때 한 스푼, 놀라운 효능</p>
+			<a href="#" class="btn">카카오파머 친구추가</a>
+			<a href="#" class="btn">판매상품 바로보기</a>
+			<br><img src="images/doraji.png">
+		</div><!--타이틀끝-->
+		<div class="fQuot">
+			<i class="fa fa-quote-left" aria-hidden="true"></i><br>
+			우리가 흔히 보는 청도라지보다 더 뛰어난데 자꾸<br>
+			사라져 가는 제주 백도라지가 안타까웠습니다.<br>
+			어느 날 노루가 도라지밭에 와서 흰 꽃이 피는<br>
+			백도라지만을 골라 먹은 것을 본 순간 평생<br>
+			여기에 바치기로 결심했습니다. 청정 제주에<br>
+			뿌리내리고 자라는, 우리가 미처 알지 못한<br>
+			백도라지의 뛰어난 효능으로<br>
+			오직 건강함만을 전합니다.<br>
+			<i class="fa fa-angle-double-down" aria-hidden="true"></i>
+		</div><!--인용 끝-->
+		<div class="fGraph">
+			<div class="graph">
+				<span>생산자의 몫 70%</span>
+				<div class="gBg"><span class="hidd">그래프 바탕 까만 부분</span>
+					<div class="gBgY"><span class="hidd">안쪽 노란부분</span></div>
+				</div>
+			</div><!--그래프 끝-->
+			<div class="fCpic">
+				<img src="images/farmer1.png"><br>
+				<p>
+					백도라지분말 35g의 소비자 가격은<br>
+					<span>17,000</span>원
+				</p>
+				<p>
+					이 중<br><span class="yellow hvB">11,900</span>원이<br>이기승님께 돌아갑니다.
+				</p>
+			</div>
+		</div><!--생산자 몫 끝-->
+		</div><!--콘텐츠 끝-->
+	</div><!--a1-->
+	
+	
+	<div class="angle a2">
+		<div class="fContent">
+		<div class="fTitle">
+			<i class="fa fa-share-alt" aria-hidden="true"></i><br>
+			<p>자연에서 스스로 건강하게 자란 과일처럼 달고 맛있는 유기농 구좌당근</p>
+			<p class="bigger">과일이야, 채소야? 유기농 당근</p>
+			<a href="#"class="btn">카카오파머 친구추가</a>
+			<a href="#"class="btn">판매상품 바로보기</a>
+			<br><img src="images/carrot.png">
+		</div>
+		<!--타이틀끝-->
+		<div class="fQuot">
+			<i class="fa fa-quote-left" aria-hidden="true"></i><br>
+			제주로 귀농한 저는 지금 농부 여행중입니다.<br> 
+			화학비료나 농약에 의존하지 않고 스스로 <br>
+			흙속에서 여러 전투를 벌여 이겨낸, 생명력 강한 <br>
+			건강한 유기농 당근을 생산하고 있습니다. <br>
+			흙투성이에 못생겼지만 자연의 맛과 <br>
+			탁월한 건강함만을 담아 키웁니다. <br>
+			건강한 유기농 당근 많이 드시면서 <br>
+			한 농부의 농사 여행도 음미해보세요. <br>
+			<i class="fa fa-angle-double-down" aria-hidden="true"></i>
+		</div><!--인용 끝-->
+		<div class="fGraph">
+			<div class="graph">
+				<span>생산자의 몫 70%</span>
+				<div class="gBg"><span class="hidd">그래프 바탕 까만 부분</span>
+					<div class="gBgY"><span class="hidd">안쪽 노란부분</span></div>
+				</div>
+			</div><!--그래프 끝-->
+			<div class="fCpic">
+				<img src="images/farmer2.jpg"><br>
+				<p>
+					유기농 당근 35g의 소비자 가격은<br>
+					<span>17,000</span>원
+				</p>
+				<p>
+					이 중<br><span class="yellow hvB">11,900</span>원이<br>유도균님께 돌아갑니다.
+				</p>
+			</div>
+		</div><!--생산자 몫 끝-->
+		</div><!--콘텐츠 끝-->
+	</div><!--a2-->
+	
+	
+	<div class="angle a3">
+	<div class="fContent">
+		<div class="fTitle">
+			<i class="fa fa-share-alt" aria-hidden="true"></i><br>
+			<p>천천히,느리게,자연을 그대로 담은 프리미엄 수제 소시지</p>
+			<p class="bigger">믿고 먹는 진짜 소시지를 만나다</p>
+			<a href="#"class="btn">카카오파머 친구추가</a>
+			<a href="sub003.html"class="btn">판매상품 바로보기</a>
+			<br><img src="images/sausage.png">
+		</div><!--타이틀끝-->
+		<div class="fQuot">
+			<i class="fa fa-quote-left" aria-hidden="true"></i><br>
+			저에게는 아름다운 꿈이 하나 있습니다. 제주의 <br>
+			건강한 땅을 밟고 청정한 물, 공기 마시며<br>
+			씩씩하게 자란 건강한 흑돼지에, <br>봄부터 심고 키운<br>
+			고추, 마늘, 버섯 등을 혼합하여 내 아이에게 먹일<br>
+			음식을 정성스럽게 만드는 엄마의 마음으로<br>
+			정직한 수제 소시지를 <br>천천히 만들어가는 것입니다.<br>
+			<i class="fa fa-angle-double-down" aria-hidden="true"></i>
+		</div><!--인용 끝-->
+		
+		<div class="fGraph">
+			<div class="graph">
+				<span>생산자의 몫 70%</span>
+				<div class="gBg"><span class="hidd">그래프 바탕 까만 부분</span>
+					<div class="gBgY"><span class="hidd">안쪽 노란부분</span></div>
+				</div>
+			</div><!--그래프 끝-->
+			<div class="fCpic">
+				<img src="images/farmer3.png"><br>
+				<p>
+					윈너 소시지 (60g x 4개)의 소비자 가격은<br>
+					<span>6,200</span>원
+				</p>
+				<p>
+					이 중<br><span class="yellow hvB">4,850</span>원이<br>이귀경님께 돌아갑니다.
+				</p>
+			</div>
+		</div><!--생산자 몫 끝-->
+	</div><!--콘텐츠 끝-->
+	</div><!--a3-->
+	
+</section><!------네번째 끝---------->
+
+<!--맛있는 소식이 궁금하다면?-->
+<div id="delicious">
+	<p>맛있는 소식이 궁금하다면?</p>
+	<a href="#"><img src="images/icons/kakao_icon.jpg">카카오 파머 친구추가</a>
+	<p>
+		(주)카카오는 통신판매중개시스템의 제공자로서,<br>
+		통신판매의 당사자가 아니며 상품의 주문, 배송 및<br>
+		환불 등과 관련한 의무와 책임은 각 판매자에게 있습니다.<br>
+	</p>
+</div>
+
+<!--푸터-->
+<footer>
+	<div id="fter">
+		<img src="images/footer_logo.png" title="" alt="동반성장 카카오 로고">
+		<address>
+			대표이사 임지훈 / 제주특별자치도 제주시 첨단로 242 | <a href="#">개인정보처리방침</a><br>
+			Copyright &copy; Kakao Corp. All rights reserved.
+		</address><!---->
+		<ul class="site">
+			<li>
+				<a href="#">관련 사이트<i class="fa fa-angle-double-down" aria-hidden="true"></i></a>
+				<ul class="sub">
+					<li><a href="#">카카오</a></li>
+					<li><a href="#">fontawesome</a></li>
+					<li><a href="#">brusselsmuseums</a></li>
+				</ul>
+			</li>
+		</ul>
+		<ul class="lang">
+			<li>
+				<a href="#">language <i class="fa fa-angle-double-down" aria-hidden="true"></i></a>
+				<ul class="sub">
+					<li><a href="#">한국어</a></li>
+					<li><a href="#">English</a></li>
+					<li><a href="#">日本語</a></li>
+				</ul>
+			</li>
+		</ul>
+	</div>
+</footer><!--푸터 끝-->
+</div><!--wrapper-->
+</body>
+</html>

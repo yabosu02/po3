@@ -1,0 +1,534 @@
+﻿<!doctype html>
+<html>
+<head>
+<meta charset="utf-8"/>
+	<title>서브페이지 01</title>
+<link rel="stylesheet" type="text/css" href="fonta/css/font-awesome.min.css">
+<link href="https://fonts.googleapis.com/css?family=Monoton|Play" rel="stylesheet">
+<style type="text/css">
+@import url(https://cdn.rawgit.com/openhiun/hangul/14c0f6faa2941116bb53001d6a7dcd5e82300c3f/nanumbarungothic.css);
+
+	*{margin:0; padding:0;}
+	img,fieldset{border:0;}
+	.hidd{width:0; height:0; line-height:0; position:absolute; left:-99999px;}
+	li{list-style-type:none;}
+	a{text-decoration:none;}
+	body{font-family:"Nanum Barun Gothic","Malgun Gothic"; font-size:16px; color:#333; background-color:#eee;}
+div#wrapper{width:1920px; margin:0 auto; background-color:#fff; position:relative; bottom:0; overflow:hidden;}
+
+
+/*-------------탑 메뉴*/
+header{width:1920px; height:62px; position:fixed; top:0; left:0; z-index:9999; opacity:0.9; background-color:#fff; box-shadow:1px 1px 10px #ccc;}
+div#headerr
+	{width:1200px; height:62px; margin:0 auto;
+	box-sizing:border-box; overflow:hidden;
+	position:relative; 
+	}
+h1 a{display:block; width:45px; height:49px; background:url("images/top_logo.png") no-repeat;  float:left; margin:5px 170px 0px 15px;}
+ul#navL{position:relative;}
+ul#navL li{float:left;}
+ul#navL li a
+	{float:left; color:#666; font-size:1em; letter-spacing:-1; font-weight:bold;
+	padding:14px 0; margin-top:10px; margin-right:67px;}
+ul#navL li a:hover{border-bottom:5px solid #ffcd00;}
+ul#navR
+	{position:absolute; right:0px;}
+ul#navR li
+	{float:left; margin-top:27px; color:#666;}
+ul#navR li a
+	{display:inline-block; vertical-align:top;
+	font-size:0.765em; color:#666; font-weight:bold;}
+ul#navR li a:hover{color:#999;}
+ul#navR li span{margin:0 8px;}
+ul#navR li i{margin-right:8px;}
+/*-----------------------------------------*/
+
+/* 콘텐츠 */
+
+section.one
+	{width:1920px; height:829px; position:relative;
+	background:url("images/sub1_001.jpg") no-repeat;
+	margin-top:60px;}
+section.one:after{content:""; clear:both; display:block;}
+	
+section.two
+	{width:1920px; height:834px; position:relative;
+	background:url("images/sub1_002.jpg") no-repeat;}
+section.two:after{content:""; clear:both; display:block;}
+	
+section.three
+	{width:1920px; height:500px; position:relative;
+	background:url("images/sub1_003.jpg") no-repeat;}
+section.three:after{content:""; clear:both; display:block;}
+	
+section.four
+	{width:1920px; height:703px; position:relative;
+	background:url("images/sub1_004.jpg") no-repeat;}
+section.four:after{content:""; clear:both; display:block;}
+
+div#cwrap
+	{width:1200px; margin:0 auto; 
+	position:relative; font-size:13px; color:#555;}
+div#cwrap:after{content:""; clear:both; display:block;}
+
+section div#cwrap article
+	{width:600px;
+	padding:35px; box-sizing:border-box; 
+	background-color:#fff; position:relative;
+	box-shadow:1px 1px 10px rgba(0,0,0,0.5);
+	opacity:0.9;
+	transition:all 0.5s;}
+section div#cwrap article:hover{opacity:1;}
+
+div#cwrap i.fa-check{color:#ffcd00; margin-right:15px;}
+section div#cwrap article>p
+		{font-size:18px; font-weight:bold; text-align:center; color:#777; margin-bottom:30px;
+		padding-bottom:25px; border-bottom:2px solid #ccc;}
+
+section div#cwrap article>ul	{margin:30px;}
+	
+	section div#cwrap article>ul li
+		{margin-bottom:10px; line-height:170%;}
+	span.space{padding-left:30px;}
+
+section div#cwrap p.Email
+	{clear:both; color:#fff; position:absolute; bottom:24px; left:375px;
+	}
+
+/*-------섹션 원*/
+section.one>div#cwrap{height:829px;}
+div.Btitle
+	{font-size:47px; font-weight:bold; color:#fff;
+	text-shadow:0px 0px 10px rgba(0,0,0,0.5);
+	position:absolute;}
+div.Btitle p{font-size:16px; font-weight:normal; margin-top:23px; vertical-align:top;}
+div.Btitle span.yellow{color:#ffcd00;}/*----*/
+div.C1{bottom:105px;}
+
+
+	
+section.one>div#cwrap>article.oneL
+	{ height:402px; 
+	 top:73px; 
+	float:left;}
+	
+	div.circle
+		{margin-left:35px;}
+	div.circle p,div.circle i	{float:left; margin-right:20px; text-align:center; }
+	div.circle p{width:118px; height:118px; border-radius:50%; background-color:#ffcd00; box-sizing:border-box; padding-top:40px; line-height:160%; color:#333; transition:all 0.2s;}
+	div.circle i {margin-top:50px;}
+	div.circle p:nth-child(3)
+		{background-color:#ff9600;}
+	div.circle p:nth-child(5)
+		{background-color:#ff7200;}
+	div.circle p:hover{transform:scale(1.2); box-shadow:3px 3px 5px rgba(0,0,0,0.5);}
+		
+	
+section.one>div#cwrap>article.oneR
+	{height:287px; float:right; top:330px;}
+/*-----------------------------------------*/
+
+/*섹션222222222222*/
+section.two>div#cwrap{height:834px;}
+section.two>div#cwrap>div.C2
+	{top:70px;}
+section.two>div#cwrap>article.oneL2
+	{height:398px; top:300px; float:left;}
+section.two>div#cwrap>article.oneR2
+	{height:416px; float:right; top:165px;}
+	
+	section.two article.oneL2 div.subA
+		{font-size:12px;
+		margin-left:30px; padding-left:132px;
+		background:url("images/ing_edu.png") no-repeat left center;}
+	span.space2	{margin-left:67px;}
+	section.two article.oneL2 div.subA a {color:#ff7a00;}
+	
+	section.two article.oneR2 div
+		{margin-left:30px; overflow:hidden;}
+		
+		section.two article.oneR2 div p {float:left; margin-right:25px;}
+		section.two article.oneR2 div ul{float:left; margin-top:10px;}
+				section.two article.oneR2 div ul li
+					{font-size:12px;
+					line-height:120%;
+					margin-bottom:45px;}
+		section.two article.oneR2 div p span
+			{display:block; text-align:center; width:113px; height:73px; border-radius:10px; box-sizing:border-box; background-color:#ffcd00; padding-top:20px; margin-bottom:10px; color:#fff; text-shadow:0px 0px 5px rgba(0,0,0,0.3);}
+		section.two article.oneR2 div p span:nth-child(2)
+			{background-color:#99937d;}
+/*------------------*/
+
+/*섹션3-------------*/
+section.three div#cwrap	{height:500px; }
+section.three div.C3{top:68px;}
+section.three article	{top:60px; left:425px;}
+/*--------------------------------------------------*/
+
+/*섹션4---------*/
+section.four div#cwrap{height:703px; }
+section.four div.C4{top:68px;}
+section.four div#cwrap article{width:1200px; top:238px;}
+
+table{border-collapse:collapse;}
+table{width:800px; margin:0 auto;}
+table th{font-weight:normal; padding:8px 0; background-color:#eee;}
+table td{text-align:center; padding:8px 0;}
+table tr{border-bottom:1px solid #fff;}
+table thead td{background:#eee;}
+table tbody td,table tfoot td{transition:all 0.3s;}
+table tbody td:hover,table tfoot td:hover{background:#ffcd00;}
+
+
+
+
+
+
+
+
+
+
+/*-------------------------------------------------*/
+/*-----푸터*/
+footer
+	{clear:both;background:#585858; position:relative;
+	width:1920px; margin:0px auto; padding:50px 0 57px 0; box-sizing:border-box; }
+footer:after{content:""; display:block; clear:both;}
+footer div#fter
+	{width:1200px; margin:0px auto; position:relative;}
+address{width:380px; font-style:normal; color:#ccc; font-size:0.750em; margin-top:23px; line-height:180%;}
+address a{color:#ccc;}
+
+div#fter>ul
+	{position:absolute; right:0; bottom:0;
+	width:120px; text-align:center;}
+div#fter ul.site
+	{right:120px; border-right:1px solid #fff; font-size:0.750em;}
+div#fter ul.lang{font-size:0.760em;}
+div#fter>ul>li>a
+	{display:block; color:#ccc; width:120px;}
+	
+div#fter ul li ul.sub
+	{position:absolute; width:120px; bottom:-300px; opacity:0; transition:all 0.5s;}
+div#fter ul li ul.sub li
+	{float:left; width:120px;}
+div#fter ul li ul.sub li a
+	{display:block; width:120px; padding:10px 0; background:#fff; opacity:0.5; color:#666; border:1px solid #ccc;}
+div#fter ul li ul.sub li a:hover
+	{opacity:1; color:red;}
+div#fter>ul.site>li:hover>ul.sub
+	{bottom:15px; opacity:0.8}
+div#fter>ul.lang>li:hover>ul.sub
+	{bottom:15px; opacity:0.8}
+/*-----------------------------------------*/
+</style>
+</head>
+<body>
+
+<div id="wrapper">
+
+<header>
+	<div id="headerr">
+	<h1><a href="index.html"><span class="hidd">동반성장 카카오</span></a></h1>
+	<ul id="navL">
+		<li><a href="#">카카오의 동반성장</a></li>
+		<li><a href="index.html#동반확산">동반성장 확산활동</a></li>
+		<li><a href="sub001.html">파트너 지원 프로그램</a></li>
+		<li><a href="#">피트니스 채널</a></li>
+	</ul>
+	<ul id="navR">
+			<li><i class="fa fa-user" aria-hidden="true"></i><a href="#">파트너사 등록</a><span>|</span></li>
+			<li><i class="fa fa-television" aria-hidden="true"></i><a href="#">전자입찰</a></li>
+		</ul>
+	</div><!--headerr-->
+</header><!--탑 메뉴 끝-->
+
+	<a name="금융지원"></a>
+	<section class="one">
+		<div id="cwrap">
+			<div class="Btitle C1">
+				<div>
+					<span class="yellow">금융지원</span> 소개 및<br>
+					신청 방법
+				</div>
+				<p>
+					kakao에서는 동반성장 상생 협약사에 금융사와 협략하여<br>
+					금융지원 프로그램을 운영하고 있습니다.
+				</p>
+			</div><!--타이틀 끝-->
+			<article class="oneL">
+				<p>패밀리 기업 대출</p>
+				<ul>
+					<li>
+						<i class="fa fa-check" aria-hidden="true"></i>
+						kakao와 동반성장 상생 협약사를 대상으로 시중보다 낮은 금리로 대출을 지원
+					</li>
+					<li>
+						<i class="fa fa-check" aria-hidden="true"></i>
+						감면금리 최대 2.0%, 최대 1억원 한도로 대출 지원
+					</li>
+					<li>
+						<i class="fa fa-check" aria-hidden="true"></i>
+						대출 지원 절차
+					</li>
+				</ul>
+				<div class="circle">
+					<p>파트너사 추천<br>kakao</p>
+					<i class="fa fa-chevron-right" aria-hidden="true"></i>
+					<p>대출 심사<br>IBK 기업 은행</p>
+					<i class="fa fa-chevron-right" aria-hidden="true"></i>
+					<p>대출 실행<br>IBK 기업 은행</p>
+				</div>
+			</article><!--oneL-->
+			<article class="oneR">
+				<p>기타 kakao의 자금지원</p>
+				<ul>
+					<li>
+						<i class="fa fa-check" aria-hidden="true"></i>
+						협력사와의 유동성 확보 및 안정적인 사업영위를 위해 모든 결제 대금을 100%현금
+						<span class="space">으로 지급</span>
+					</li>
+					<li>
+						<i class="fa fa-check" aria-hidden="true"></i>
+						명절 기간 대금 선지급
+					</li>
+					<li>
+						<i class="fa fa-check" aria-hidden="true"></i>
+						대/중소 협력기관과 함께 정부지원 사업 참여
+					</li>
+				</ul>
+			</article><!--oneR-->
+			<p class="Email">
+				kakao 파트너사 금융 담당자 : 동반성장TF 조은범 winwin.kakao@daum.net
+			</p>
+		</div><!--cwrap-->
+	</section><!--one-->
+	
+	<a name="교육지원"></a>
+	<section class="two">
+		<div id="cwrap">
+			<div class="Btitle C2">
+				<div>
+					<span class="yellow">교육지원</span> 소개 및<br>
+					신청 방법
+				</div>
+				<p>
+					kakao는 동반성장 상생 협약사에 다양한 교육 지원을 드리고자,<br>					온/오프라인 교육 프로그램을 제공하고 있습니다.
+				</p>
+			</div><!--타이틀 끝-->
+			<article class="oneL2">
+				<p>kakado edu.</p>
+				<ul>
+					<li>
+						<i class="fa fa-check" aria-hidden="true"></i>
+						kakao.edu.는 파트너사 임직원 분들을 위하여 직무별 핵심 내용을 간추려 주요메시지,<br><span class="space">
+키워드 중심의 짧은 교육 영상을 온라인으로 제공해 드리고 있습니다.</span>
+					</li>
+					<li>
+						<i class="fa fa-check" aria-hidden="true"></i>
+						kakao edu.교육안내
+						  <div class="subA">
+							<ul>
+								<li>
+								- 교육과정 : 비즈니스 스킬 사업분야별 직무등 360개 과정
+								</li>
+								<li>
+								- 신청기간 : 1차 - 2017년 5월 08일 ~ 19일 (완료) <br>
+								<span class="space2">2차 - 2017년 6월 08일 ~ 19일 (진행중) </span><br>
+								<span class="space2">3차 - 2017년 7월 08일 ~ 18일 (예정)</span>
+								</li>
+								<li>
+									- 교육사이트 :<a href="#"> http://kakaoedu.hunet.co.kr</a> 
+								</li>
+							</ul>
+						  </div>
+					</li>
+					<li>
+						<i class="fa fa-check" aria-hidden="true"></i>
+						kakao edu 관련문의는 아래 담당자에게 문의해 주시기 바랍니다.
+					</li>
+				</ul>
+			</article><!--oneL2-->
+			<article class="oneR2">
+				<p>
+					kakao 클래스 with Partners
+				</p>
+				<ul>
+				<li>
+					<i class="fa fa-check" aria-hidden="true"></i>
+					kakao 클래스 with Partners는 카카오에 재직 중인 각 분야별 전문가 분들이 직접 강<br><span class="space">의를 진행하여 카카오의 경험과 노하우를 파트너사 임직원분들에게 공유하는 자리입</span><br><span class="space">니다.</span>
+				</li>
+				<li>
+					<i class="fa fa-check" aria-hidden="true"></i>
+					kakao 클래스 with Partners 강의 안내
+				</li>
+				</ul>
+				<div>
+					<p>
+						<span>2차<br>교육 완료</span>
+						<span>3차<br>교육 예정</span>
+					</p>
+					<ul>
+						<li>
+							- 주    제 : 특허상표 & 개인정보보호<br>
+							- 강의자 : 카카오 전문 담당자 <br>
+							- 일    정 : 2017.06.28(수) 15시 <br>
+							- 장    소 : 카카오 한남오피스 5F (일신빌딩)<br>
+						</li>
+						<li>9월 오픈 예정</li>
+					</ul>
+				</div>
+			</article><!--oneR2-->
+			<p class="Email">
+				kakao 파트너사 교육 담당자 : 동반성장TF 조은범 winwin.kakao@daum.net
+			</p>
+		</div>
+	</section><!--two-->
+	
+	<a name="장례지원"></a>
+	<section class="three">
+		<div id="cwrap">
+			<div class="Btitle C3">
+				<div>
+					<span class="yellow">장례</span>지원
+				</div>
+				<p>
+					kakao는 가족분들의 갑작스러운 슬픔을 같이 나누는 마음으로,<br>
+					협약사 임직원을 대상으로 장례용품 지원 서비스를 운영 합니다.
+				</p>
+			</div><!--타이틀 끝-->
+			<article>
+				<ul>
+					<li>
+						<i class="fa fa-check" aria-hidden="true"></i>지원대상<br>
+						<span class="space">kakao 동반성장 상생 협약사 임직원 본인 및 배우자·자녀, (본인 및 배우자의)</span><br>
+						<span class="space">부모·형제·자매</span>
+					</li>
+					<li>
+						<i class="fa fa-check" aria-hidden="true"></i>지원범위<br>
+<span class="space">300인분 일회용 장례용품 1SET</span><br>
+<span class="space">* 장례용품 구성 : 국/밥 용기(300), 종이컵, 소주컵, 숟가락, 젓가락, 접시(대,중,소),</span><br>
+<span class="space"> 부의록, 수납케이스, 포장박스, 슬리퍼, 식탁보</span>
+					</li>
+					<li>
+						<i class="fa fa-check" aria-hidden="true"></i>신청방법<br>
+<span class="space">24시간 콜센터 : 1600-4401(해피엔딩)</span><br>
+<span class="space">* 연락 시 카카오 상생협약사 회사명을 말씀해 주시기 바랍니다.</span>
+					</li>
+				</ul>
+			</article>
+		</div>
+	</section><!--three-->
+	
+	<a name="건강지원"></a>
+	<section class="four">
+		<div id="cwrap">
+			<div class="Btitle C4">
+				<div>
+					<span class="yellow">검강검진</span> 지원
+				</div>
+				<p>
+					kakao와 제휴한 건강검진 기관과 병원을 통해 kakao임직원과 동일한 조건으로
+					<br>종합검진을 이용하실 수 있습니다.
+				</p>
+			</div><!--타이틀 끝-->
+			<article>
+				<ul>
+					<li>
+						<i class="fa fa-check" aria-hidden="true"></i>지원대상<br>
+						<span class="space">kakao 동반성장 상생 협약사 임직원 본인 및 배우자·자녀, (본인 및 배우자의) 부모·형제·자매</span>
+					</li>
+					<li>
+						<i class="fa fa-check" aria-hidden="true"></i>검진상품<br>
+						<span class="space">일반 검진 상품 (18만원)</span><br>
+						<span class="space">* 기관 및 병원별 추가 검진 상품도 동일 할인율 적용으로 산정 됩니다.</span><br>
+						<span class="space">* 검진 비용은 검진 후 현장 개별 결제하시면 됩니다.</span><br>
+						<span class="space">* 검진 관련 세부 사항 및 신청방법은 파트너사의 대표 담당자에게 안내 드리고 있습니다</span><br>
+					</li>
+					<li>
+						<i class="fa fa-check" aria-hidden="true"></i>검진기능 기관 및 병원 안내
+					</li>
+				</ul>
+				<table>
+					<thead>
+					<tr>
+						<th>구분</th>
+						<td>녹십자</td>
+						<td>필립메디컬센터</td>
+						<td>메디피움</td>
+						<td>인터케어</td>
+						<td>KMI</td>
+						<td>한신메디피아</td>
+						<td>분당차병원</td>
+						<td>순천향병원</td>
+					</tr>
+					</thead>
+					<tbody>
+					<tr>
+						<th>검진장소</th>
+						<td>서초동</td>
+						<td>분당</td>
+						<td>분당</td>
+						<td>테헤란로</td>
+						<td>강남/수원</td>
+						<td>장원동(서초구)</td>
+						<td>분당(야탑)</td>
+						<td>한남동</td>
+					</tr>
+					<tr>
+						<th>검진기간</th>
+						<td>연중내내</td>
+						<td>5월~9월</td>
+						<td>연중내내</td>
+						<td>3월~12월</td>
+						<td>연중내내</td>
+						<td>연중내내</td>
+						<td>3월~8월</td>
+						<td>연중내내</td>
+					</tr>
+					</tbody>
+					<tfoot>
+					<tr>
+						<th>검진금액</th>
+						<td>17만원</td>
+						<td colspan="7">18만원</td>
+					</tr>
+					</tfoot>
+				</table>
+			</article>
+		</div>
+	</section><!--four-->
+
+
+<footer>
+	<div id="fter">
+		<img src="images/footer_logo.png" title="" alt="동반성장 카카오 로고">
+		<address>
+			대표이사 임지훈 / 제주특별자치도 제주시 첨단로 242 | <a href="#">개인정보처리방침</a><br>
+			Copyright &copy; Kakao Corp. All rights reserved.
+		</address><!---->
+		<ul class="site">
+			<li>
+				<a href="#">관련 사이트<i class="fa fa-angle-double-down" aria-hidden="true"></i></a>
+				<ul class="sub">
+					<li><a href="#">카카오</a></li>
+					<li><a href="#">fontawesome</a></li>
+					<li><a href="#">brusselsmuseums</a></li>
+				</ul>
+			</li>
+		</ul>
+		<ul class="lang">
+			<li>
+				<a href="#">language <i class="fa fa-angle-double-down" aria-hidden="true"></i></a>
+				<ul class="sub">
+					<li><a href="#">한국어</a></li>
+					<li><a href="#">English</a></li>
+					<li><a href="#">日本語</a></li>
+				</ul>
+			</li>
+		</ul>
+	</div>
+</footer><!--푸터 끝-->
+</div><!--wrapper끝-->
+</body>
+</html>

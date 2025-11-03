@@ -1,0 +1,820 @@
+﻿<!doctype html>
+<html>
+<head>
+<meta charset="utf-8"/>
+	<title>동반성장with kakao 우리들의 win win kakao</title>
+<link rel="stylesheet" type="text/css" href="fonta/css/font-awesome.min.css">
+<link href="https://fonts.googleapis.com/css?family=Monoton|Play" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet">
+<style type="text/css">
+@import url(https://cdn.rawgit.com/openhiun/hangul/14c0f6faa2941116bb53001d6a7dcd5e82300c3f/nanumbarungothic.css);
+	*{margin:0; padding:0;}
+	img,fieldset{border:0;}
+	li{list-style-type:none;}
+	a{text-decoration:none;}
+	.hidd{width:0; height:0; line-height:0; position:absolute; left:-9999px;}
+	body{font-size:16px; color:#333; font-family:"Nanum Barun Gothic","Malgun Gothic"; background-color:#eee;}
+div#wrapper{width:1920px; margin:0 auto; background-color:#fff; position:relative; overflow:hidden;}
+div#wrapper:after{content:""; display:block; clear:both;}
+div#transK
+	{width:584px; height:1058px; position:absolute; left:0px;
+	background:url("images/transparent.png") no-repeat; opacity:0.5;}
+
+/*탑 메뉴*/
+header
+	{width:100%; height:62px; position:fixed; z-index:9000;
+	opacity:0.9; background-color:#fff; box-shadow:1px 1px 10px #ccc;}
+#headerr{width:1200px; height:62px; margin:0px auto; position:relative;  box-sizing:border-box;  overflow:hidden;}
+h1 a
+	{display:block; width:45px; height:49px; background:url("images/top_logo.png") no-repeat;
+	margin:5px 170px 0px 15px; float:left;}
+ul#navL{position:relative;}
+ul#navL li{float:left;}
+ul#navL li a
+	{float:left; 
+	color:#666; font-size:1em; letter-spacing:-1; font-weight:bold;
+	padding:14px 0; margin-top:10px; margin-right:67px;}
+ul#navL li a:hover
+	{border-bottom:5px solid #ffcd00;}
+ul#navR
+	{position:absolute; right:0px;}
+ul#navR li
+	{float:left; margin-top:27px; color:#666;}
+ul#navR li a
+	{display:inline-block; vertical-align:top; 
+	font-size:0.765em; color:#666; font-weight:bold;
+	}
+ul#navR li a:hover{color:#999;}
+ul#navR li span{margin:0 8px;}
+ul#navR li i
+	{margin-right:8px;}
+/*탑메뉴끝-----------------------*/
+
+section#con01
+	{width:1200px; margin:0 auto; position:relative; 
+	padding-top:220px;}
+section#con01:after{content:""; display:block; clear:both;}
+	
+	/*----타이틀---*/
+	div.ttl
+	{position:absolute; width:1070px; z-index:8000;
+	 top:-240px; 
+	}
+	div.ttl h2	
+		{text-indent:-10px;
+		font-size:11em; color:white;}
+			div.ttl h2 span.yellow	{color:#ffcd00;}
+			div.ttl h2 span.smaller{font-size:70%;}
+	div.ttl h3{font-size:2.5em; margin-top:10px; color:#444; font-weight:bold;}
+	div.ttl p
+		{margin:33px 0;
+		font-size:1.5em; color:#444; font-family:Arial;
+		line-height:1.5em;}
+	div#moreM
+		{position:relative;}
+	div.ttl div#moreM p.more{position:relative; font-size:0.9em; color:#333; z-index:200; word-spacing:1px; letter-spacing:-1.5px;}
+	div.ttl div#moreM p.more i{margin-left:10px; color:#888; font-size:1.5em; vertical-align:top;}
+	
+	div.ttl p.more a{color:#333;}
+	div.ttl span.circleS 
+		{width:50px; height:50px; border-radius:50%; background-color:#ffcd00;
+		position:absolute; left:-25px; z-index:1;	top:-15px;}
+		
+	p.more a.mh span.txt{position:relative; z-index:3;}
+		a.mh:hover span.circleS{animation:biggy 3s;}
+		
+	@keyframes biggy
+	{
+	0%{tranfrom:scale(1);}
+	50%{transform:scale(5); opacity:0;}
+	70%{transform:scale(1); opacity:0;}
+	100%{transform:scale(1); opacity:0;}
+	}
+	
+	@keyframes move
+		{
+		0%{transform:translateX(0px);}
+		50%{transform:translateX(20px);}
+		100%{transform:translateX(1px);}
+		}
+	div.ttl div#moreM a:hover i.fa-long-arrow-right
+		{animation:move 1s infinite;}
+/*-----------------타이틀 끝---------------------*/
+
+div.morM{position:absolute;}
+div.moreR{right:0; text-align:right;}
+h4{font-size:4.5em; color:#333; letter-spacing:-1px;}
+span.yellow{color:#ffcd00;}
+div.morM a.more{color:#333; position:relative;}
+div.morM a.more span.text{position:relative; z-index:50;}
+div.morM a.more i{margin:0 20px;}
+div.moreR a.more span.circleS
+	{width:50px; height:50px; border-radius:50%; background-color:#ffcd00; position:absolute; right:-25px; top:-15px; z-index:10;}
+a.more{display:block; margin-top:20px; font-size:14px;}	
+ a.more:hover i.fa-long-arrow-left
+	{animation:moveR 1s infinite;}
+ a.more:hover span.circleS
+	{animation:biggy 3s;}
+		@keyframes moveR
+		{0%{transform:translateX(0px);}
+		50%{transform:translateX(-20px);}
+		100%{transform:translateX(-1px);}
+		}
+/*컨텐츠1의 타이틀 끝*/
+
+
+
+div#fR01,div#fR02	{float:right; padding-top:330px; margin-left:100px;}
+div#fR02{padding-top:250px;}
+	div#fR01 a,div#fR02 a
+		{display:block; background-color:#ffcd00; margin-bottom:137px;
+		width:300px; height:300px; border-radius:10%;
+		text-align:center; color:#333; font-weight:bold; font-size:1.3em;
+		position:relative; overflow:hidden;
+		transition:all 2s;
+		box-shadow:5px 5px 15px #999;}
+	div#fR01 a img,div#fR02 a img
+		{padding:40px 0 20px 0;
+		transition:all 1s;}
+	div#fR01 span.disap,div#fR02 span.disap
+		{transition:all 1s;}
+
+div#fR01 a:hover img,div#fR01 a:hover span.disap,div#fR02 a:hover img,div#fR02 a:hover span.disap
+	{opacity:0;}
+div#fR01 a:hover,div#fR02 a:hover
+	{background-color:#494015;
+	top:10px;}
+div#fR01 img.hoverS,div#fR02 img.hoverS
+	{position:absolute; top:-40px; left:25px; opacity:0;
+	transition:all 0.7s;}
+div#fR01 a:hover img.hoverS	{opacity:0.5; top:50%;}
+div#fR02 a:hover img.hoverS  {opacity:0.5; top:30%; left:30%;}
+/**/
+	div#fR01 span.hoverS02,div#fR02 span.hoverS02
+		{color:#fff; font-weight:normal; font-size:0.8em; line-height:2.3em;
+		position:absolute; top:0px; padding:50px 30px; opacity:0;
+		transition:all 0.7s;}
+			div#fR01 span.hoverS02
+				{text-align:right; right:0px;}
+			div#fR02 span.hoverS02
+				{text-align:left; left:0px;}
+	div#fR01 span.hoverS02 strong,div#fR02 span.hoverS02 strong
+		{font-size:2em; font-weight:bold;}
+	div#fR01 a:hover span.hoverS02,div#fR02 a:hover span.hoverS02
+		{opacity:0.7;}		
+/*---컨텐츠01 끝--*/
+/*----------------------------컨텐츠2-----------------*/
+div.Ljh
+	{width:1920px; height:966px; background:url("images/represent.png") no-repeat;
+	position:relative; top:-80px;}
+div.transK2
+	{width:1630px; height:1220px; opacity:0.3;
+	position:absolute;
+	background:url("images/transparent02.png") no-repeat;
+	left:-700px; top:1600px;
+	}
+section#con02
+	{width:1200px; position:relative; margin:0 auto;
+	top:-1025px;
+	}
+section#con02:after
+	{content:""; display:block; clear:both;}
+	/*컨텐츠02타이틀---------------*/
+	section#con02 div.morM
+		{position:relative;}
+	section#con02 div.morM a.more
+		{position:relative; display:block;}
+	section#con02 div.morM a.more span.circleS
+		{position:absolute; left:-25px; top:-20px;
+		width:50px; height:50px; border-radius:50%; background-color:#ffcd00;}
+	section#con02 div.morM a.more:hover i.fa-long-arrow-right
+		{animation:move 1s infinite;}
+	/* 타이틀 끝 */
+section#con02 p.bolder
+	{font-weight:bold; font-size:1.8em; line-height:1.2em; letter-spacing:-1px;}
+section#con02 p
+	{margin:50px 0; line-height:2.3em; font-size:0.85em;}
+
+
+/*컨텐츠 03*/
+section#con03{width:1200px; position:relative; margin:0 auto; top:-965px; padding-top:210px;}
+section#con03:after{content:""; display:block; clear:both;}
+section#con03 div.morM
+	{position:absolute; top:0px;}
+
+section#con03 div.imgL,section#con03 div.imgR
+	{width:1200px; height:798px; box-sizing:border-box; padding-top:220px;
+	position:relative;}
+section#con03 div.imgL
+	{padding-left:644px;}
+section#con03 div.imgR
+	{padding-left:64px;}
+		
+	section#con03 p	{margin:38px 0; font-size:0.813em; color:#666;}
+	section#con03 p.bigB{font-weight:bold; text-shadow:1px 1px 10px #eee; letter-spacing:-1px; color:#333; font-size:27px; line-height:140%;}
+
+	section#con03 ul.btn li
+		{float:left;width:140px; height:35px; box-sizing:border-box; line-height:35px; margin-right:16px;
+		position:relative; z-index:20;}
+	section#con03 ul.btn li a
+		{float:left; width:135px; height:35px; box-sizing:border-box; padding-left:15px;border-radius:10px; border:1px solid #666;
+		font-size:0.813em; color:#666; 
+		transition:all 0.1s;
+		}
+	section#con03 ul.btn li a i
+		{margin-left:15px;}
+		
+	section#con03 ul.btn li a:hover
+		{background-color:#ffcd00; color:#fff;
+		border-color:#fff;}
+	section#con03 ul.btn li a:hover i
+		{animation:moveB 1s infinite;}
+		@keyframes moveB
+		{
+		0%{transform:translateX(0); color:#fff;}
+		50%{transform:translateX(10px);color:#fff;}
+		100%{transform:translateX(0);color:#fff;}
+		}
+
+section#con03 div.bgimg
+	{width:583px; height:798px; 	position:absolute; top:0; z-index:200;}
+section#con03 div.bgimg1
+	{background:url("images/thumb_01.jpg") no-repeat;left:10px;}
+section#con03 div.bgimg2
+	{background:url("images/thumb_02.jpg") no-repeat; right:10px;}
+section#con03 div.bgimg3
+	{background:url("images/thumb_03.jpg") no-repeat;left:10px;}
+section#con03 div.bgimg4
+	{background:url("images/thumb_04.png") no-repeat; right:10px;}
+section#con03 div.bgimg5
+	{background:url("images/thumb_05.png") no-repeat;left:10px;}
+	
+	section#con03 div.bgimg div.bgblack
+		{width:583px; height:798px; background-color:#222; text-align:center;		overflow:hidden;
+		opacity:0; transform:rotateY(100deg); transition:all 0.5s;}
+			
+			section#con03 div.bgimg div.bgblack span.lobster
+				{display:block; padding-top:300px;
+				font-family:"lobster"; color:#fff; font-size:100px; opacity:0;padding-top:600px;
+				transition:all 0.5s;}
+			
+	section#con03 div.bgimg:hover div.bgblack
+		{opacity:0.5; transform:rotateY(0deg);}
+	section#con03 div.bgimg:hover div.bgblack span.lobster
+		{font-size:220px;  opacity:1;}
+/*------------컨3끝---------*/
+/*노란배경*/
+div.transYu{background:url("images/yellow_upper.png") no-repeat;	width:1920px; height:325px;
+	position:absolute; top:7100px; z-index;10;}
+div.transYd{background:url("images/yellow_down.png") no-repeat; width:1920px; height:325px; position:absolute; top:7420px; z-index:7;}
+
+/* -----------------------------컨텐츠04*/
+section#con04
+	{width:1200px; margin:0 auto; position:relative; z-index:300;
+	top:-760px;
+	padding-bottom:100px;}
+section#con04:after{content:""; clear:both; display:block;}
+section#con04 div.morM a.more{position:relative;}
+section#con04 div.morM a.more span.circleS
+	{width:50px; height:50px; border-radius:50%; background-color:#ffcd00;
+	position:absolute; left:-25px; top:-15px; z-index:10;}
+section#con04 div.morM a.more:hover i
+	{animation:move 1s infinite;}
+	/*타이틀끝*/
+section#con04 div.kakaoF
+	{width:1200px; height:1050px; box-sizing:border-box;
+	background:url("images/kakaf.png") no-repeat; background-position:top center;
+	padding-top:950px; text-align:center; font-size:1.5em; color:#777;
+	letter-spacing:-1px; word-spacing:5px; line-height:160%;
+	text-shadow: 0px 0px 10px #ddd;}
+
+section#con04 div.tables
+	{width:1200px; margin:0 auto; box-sizing:border-box;
+	padding-left:10px; margin-bottom:10px;}
+section#con04 div.tables:after{content:""; display:block; clear:both;}
+	
+section#con04 article
+	{width:380px; height:300px; border:1px solid #eee; box-sizing:border-box; padding:70px;
+	float:left; position:relative;	margin:10px 0 0 10px; transition:all 0.5s;
+	border-radius:10px; box-shadow:5px 5px 5px #ccc;
+	overflow:hidden;}
+	
+	section#con04 article strong
+		{font-size:1.563em; color:#666;}
+	section#con04 article p
+		{margin:32px 0; font-size:0.8em; color:#999; line-height:160%;
+		position:relative; z-index:6;}
+	section#con04 ul
+		{position:absolute; bottom:52px; left:70px; z-index:20;}
+	section#con04 ul li a
+		{display:block; width:135px; height:33px; border:1px solid #aaa; box-sizing:border-box;
+		line-height:33px; padding-left:17px; border-radius:20px;
+		font-size:0.875em; color:#666;
+		transition:all 0.2s;}
+	section#con04 ul li a i
+		{margin-left:48px;}
+	
+	section#con04 ul li a:hover
+		{background-color:#666; color:#ffcd00; border-color:#ffcd00;}
+	section#con04 ul li a:hover i
+		{animation:moveBB 1s infinite;}
+		
+			@keyframes moveBB
+				{
+					0%{transfrom:translateX(0px);}
+					50%{transform:translateX(-20px);}
+					100%{transform:translateX(-1px);}
+				}
+	section#con04 article:hover
+		{background:#eee;}
+
+section#con04 article>i
+	{position:absolute; right:-30px; bottom:-70px; font-size:300px; color:#fff; opacity:0;
+	z-index:5;}
+section#con04 article:hover>i
+	{animation:moveI 5s linear infinite; }
+	
+		@keyframes moveI
+			{
+				0%{transform:scale(0.1); }
+				10%{transform:scale(1); opacity:0.5;}
+				70%{transform:scale(1); opacity:0.5;}
+				100%{transform:scale(1); opacity:0.5;}
+			}
+
+
+/*푸터*/
+footer
+	{clear:both; position:absolute;  background:#585858;
+	width:1920px; padding:50px 0 57px 0;
+	bottom:0;}
+footer:after{content:""; display:block; clear:both;}
+footer div#fter
+	{width:1200px; margin:0 auto; position:relative;}
+address
+	{width:380px;	font-style:normal; color:#ccc; font-size:0.750em;
+	margin-top:23px;	line-height:180%;}
+address a{color:#ccc; font-weight:normal;}
+
+
+div#fter>ul
+	{position:absolute; right:0; bottom:0px;
+	width:120px; text-align:center;}
+div#fter ul.site
+	{right:120px; border-right:1px solid #fff; font-size:0.750em;}
+div#fter ul.lang{font-size:0.760em;}
+div#fter>ul>li>a
+	{display:block; color:#ccc; width:120px;}
+	
+div#fter ul li ul.sub
+	{position:absolute; width:120px;
+	bottom:-300px;
+	opacity:0; transition:all 0.5s;}
+div#fter ul li ul.sub li
+	{float:left; width:120px; }
+div#fter ul li ul.sub li a
+	{display:block; width:120px; padding:10px 0px; background:#fff; opacity:0.5;
+	color:#666; border:1px solid #ccc;}
+div#fter ul li ul.sub li a:hover
+	{opacity:1; color:red;}
+
+div#fter>ul.site>li:hover>ul.sub
+	{bottom:15px; opacity:0.8;}
+div#fter>ul.lang>li:hover>ul.sub
+	{bottom:15px; opacity:0.8;}
+
+	
+
+</style>
+</head>
+<body>
+
+<div id="wrapper">
+	
+<div id="transK">
+	<span class="hidd">(반투명화시킨 K이미지 공중에 띄우기)</span>
+</div>
+<!---->
+	<header>
+	<div id="headerr">
+		<h1><a href="index.html"><span class="hidd">동반성장 카카오</span></a></h1>
+		<ul id="navL">
+			<li><a href="#">카카오의 동반성장</a></li>
+			<li><a href="#동반확산">동반성장 확산활동</a></li>
+			<li><a href="sub001.html">파트너 지원 프로그램</a></li>
+			<li><a href="#">피트니스 채널</a></li>
+		</ul>
+		<ul id="navR">
+			<li><i class="fa fa-user" aria-hidden="true"></i><a href="#">파트너사 등록</a><span>|</span></li>
+			<li><i class="fa fa-television" aria-hidden="true"></i><a href="#">전자입찰</a></li>
+		</ul>
+	</div>
+	</header><!--메뉴 끝-->
+	
+		<div class="sp-slideshow">
+			<!--
+			<input id="button-1" type="radio" name="radio-set" class="sp-selector-1" checked="checked" />
+			<label for="button-1" class="button-label-1"></label>
+			
+			<input id="button-2" type="radio" name="radio-set" class="sp-selector-1" checked="checked" />
+			<label for="button-2" class="button-label-1"></label>
+			
+			<input id="button-3" type="radio" name="radio-set" class="sp-selector-1" checked="checked" />
+			<label for="button-3" class="button-label-1"></label>
+			-->
+			<div class="sp-content">
+				<div class="sp-parallax-bg"></div>
+				<ul class="sp-slider clearfix">
+					<li><img src="images/001.png" alt="001"/></li>
+					<!--<li><img src="images/002.png" alt="002"/></li>
+					<li><img src="images/003.png" alt="003"/></li>-->
+				</ul>
+			</div><!--sp-content-->
+		</div><!--sp-slideshow-->
+<!---헤더 끝-->
+<!-----------------컨텐츠1 시작----------------->
+<section id="con01">	
+		<div class="ttl">
+			<h2>
+				<span class="yellow">Kakao</span><span class="smaller">의 동반성장</span>
+			</h2>
+			<h3>파트너와 함께 더 나은 세상을 만들다.</h3>
+			<p>
+			We connect everything for the better world<br>
+			with kakao
+			</p>
+			<div id="moreM">
+				<p class="more">
+					<a href="#" class="mh"><span class="txt">카카오의 동반 성장</span><i class="fa fa-long-arrow-right" aria-hidden="true"></i><span class="circleS">
+					</span></a> 
+				</p>
+			</div>
+		</div><!--타이틀 끝-->
+
+<div class="morM moreR">	
+	<h4>
+		<span class="yellow">파트너</span>&nbsp;지원<br>프로그램
+	</h4>
+	<a href="sub001.html" class="more">
+		<i class="fa fa-long-arrow-left" aria-hidden="true"></i><span class="text">READ MORE</span>
+		<span class="circleS">
+		</span>
+	</a>
+</div><!----->
+
+
+
+	<!--컨텐츠 4버튼-->
+	<div id="fR01">
+		<a href="sub001.html#교육지원">
+			<img src="images/info_s_002.png" alt="교육지원" title=""><br><span class="disap">교육지원</span>
+			<br>
+			<img class="hoverS" src="images/info_h_002.png">
+			<span class="hoverS02">
+				<strong>교육 지원</strong><br>
+				kakao 에듀<br>
+				kakao 클래스 with partner
+			</span>
+		</a>
+		<a href="sub001.html#장례지원">
+			<img src="images/info_s_004.png" alt="장례지원" title=""><br><span class="disap">장례지원</span>
+			<br>
+			<img class="hoverS" src="images/info_h_004.png">
+			<span class="hoverS02">
+				<strong>장례 지원</strong><br>
+				지원 대상<br>
+				지원 범위<br>
+				신청 안내				
+			</span>
+		</a>
+	</div>
+	<div id="fR02">
+		<a href="sub001.html#금융지원">
+			<img src="images/info_s_001.png" alt="금융지원" title=""><br><span class="disap">금융지원</span>
+			<br>
+			<img class="hoverS" src="images/info_h_001.png">
+			<span class="hoverS02">
+				<strong>금융 지원</strong><br>
+				패밀리 기업 대출<br>
+				기타 kakao 자금 지원
+			</span>
+		</a>
+		<a href="sub001.html#건강지원">
+			<img src="images/info_s_003.png" alt="건강검진지원" title=""><br><span class="disap">건강검진지원</span>
+			<br>
+			<img class="hoverS" src="images/info_h_003.png">
+			<span class="hoverS02">
+				<strong>건강검진지원</strong><br>
+				지원 대상<br>
+				검진상품<br>
+				검진 기관 및 병원 안내
+			</span>
+		</a>
+	</div>
+	
+	
+</section><!---------------콘텐츠 1 끝----------------------->
+<!---콘텐츠2 시작-->
+<div class="Ljh"><span class="hidd">대표이사 임지훈.jpg</span></div>
+<div class="transK2">
+	<span class="hidd">동반성장카카오 로고</span>
+</div>
+
+<section id="con02">
+
+<div class="morM">
+	<h4>
+		kakao의<br>
+		<span class="yellow">동반 성장</span>
+	</h4>
+	<a href="#" class="more">
+		<span class="text">READ MORE</span><i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+		<span class="circleS">
+		</span>
+	</a>
+</div><!--제목끝-->
+
+	<p class="bolder">
+		안녕하세요.<br>
+		kakao 대표이사 임지훈입니다.
+	</p>
+	<p>
+	카카오는 ‘새로운 연결, 더 나은 세상(Connect Everything)’을 비전으로 다양한<br>
+	노력을 해왔습니다. 카카오는 사람과 사람, 사람과 정보, 사람과 세상을 연결하는 플랫폼 역할을<br>
+	통해 더 나은 세상을 	만들어갈 수 있다고 믿습니다.<br>
+	카카오 플랫폼을 통해 파트너들과 세상을 연결하는 일은 중요한 가치인 동시에<br>
+	저희가 가장 잘 할 수 있는 일입니다.	카카오 파트너들과의 동반성장은 더 나은 세상을 위한<br>
+	초석입니다.카카오 파트너들의 성장이 카카오의 성장이며, 카카오의 성장은 파트너들의<br>
+	성공으로 이어질 것입니다. 카카오는 인터넷, 모바일 업계의 빠른 변화와<br>
+	치열한 경쟁 속에서도 파트너들과 상생을 통해 더 큰 도약의 밑그림을 그려왔습니다.<br>
+	앞으로도 파트너들과 함께 카카오 플랫폼을 통한 동반성장의 새로운 모델을 만들어가도록<br>
+	노력하겠습니다. 인터넷과 모바일 세상의 새로운 길을 함께 걸어가겠습니다.<br>
+	‘파트너들과 함께 더 나은 세상을 만드는 카카오의 동반성장’ 그 길에 함께 가주십시오.<br>
+	연결과 혁신을 통해 파트너들과 함께 성장할 수 있는 카카오가 되도록 노력하겠습니다.<br><br><br>
+	대표이사
+	</p>
+</section><!------------컨텐츠02 끝-------------->
+<!--컨텐츠03---->
+<a name="동반확산"></a>
+<section id="con03">
+<div class="morM moreR">
+	<h4>
+		동반 성장<br>
+		<span class="yellow">확산</span> 활동
+	</h4>
+	
+	<a class="more" href="#">
+		<i class="fa fa-long-arrow-left" aria-hidden="true"></i><span class="text">READ MORE</span>
+		<span class="circleS"></span>
+	</a>
+</div>
+		<div class="imgL">
+			<p class="bigB">
+			‘정직한 파트너들과 더 신선한 제품으로<br>
+			함께 성장합니다.’
+			</p>
+			<img src="images/img_kakaofarmer.png">
+			<p>
+				제대로 된 것만 생산하겠다는 고집스런 어린 농부, 장인 정신으로 대를 이어가는 젊은 아들<br>
+				이제 희망으로 밥상을 차려봅니다.<br><br>
+
+				카카오파머는 흙냄새 나는 싱싱한 농산물을 생산하는 농부와 <br>
+				안심하고 먹을 수 있는 농산물을 원하는 소비자를 카카오톡을 통해 연결합니다.<br><br>
+				
+				농산물을 만나는 새로운 습관
+			</p>
+			<ul class="btn">
+				<li><a href="sub002.html">자세히 보기<i class="fa fa-angle-right" aria-hidden="true"></i></a></li>
+				<li><a href="#">홍보영상보기<i class="fa fa-angle-right" aria-hidden="true"></i></a></li>
+			</ul>
+			<div class="bgimg bgimg1">
+				<span class="hidd">이미지</span>
+				<div class="bgblack">
+					<span class="lobster">farmer</span>
+				</div>
+			</div>
+		</div>
+		
+		<div class="imgR">
+			<p class="bigB">
+				‘우수한 제조업 파트너들과<br>
+				더 낭비 없는 제품으로 함께 성장합니다.’
+			</p>
+			<img src="images/img_kakaomakers.png">
+			<p>
+				카카오메이커스는 다양한 제조업들의 안정적인 판로를 제공하고,<br>
+				소비자는 가치있는 제품을 선택할 수 있도록 생산자와 소비자를 연결하고자 합니다.<br><br>
+				재고없는 생산 구조로 제조업의 근본적인 문제를 해결하고,<br>
+				그에 따른 혜택이 소비자들에게 돌아갈 수 있도록 하겠습니다.<br><br>
+				낭비없는 생산과 가치 있는 소비, 카카오메이커스가 앞당기고 싶은 미래 입니다.
+			</p>
+			<ul class="btn">
+				<li><a href="#">자세히 보기<i class="fa fa-angle-right" aria-hidden="true"></i></a></li>
+			</ul>
+			<div class="bgimg bgimg2">
+				<span class="hidd">이미지</span>
+				<div class="bgblack">
+					<span class="lobster">makers</span>
+				</div>
+			</div>
+		</div>
+		
+		<div class="imgL">
+			<p class="bigB">
+				‘다양한 분야의 창작자와 후원자들이<br>소통하고 함께 만들어 갑니다.’
+			</p>
+			<img src="images/img_storyfunding.png">
+			<p>
+				“당신의 스토리는 힘이 있습니다.”<br><br>
+				스토리펀딩은 창작자와 후원자를 연결하고 소통의 장을 마련하는 콘텐츠 크라우드펀딩<br>
+				플랫폼 입니다.<br><br>
+				세상에 없던 창작물, 세상을 바꿀 아이디어를 가진 창작자라면<br>
+				누구든 참여할 수 있습니다.
+			</p>
+			<ul class="btn">
+				<li><a href="#">자세히 보기<i class="fa fa-angle-right" aria-hidden="true"></i></a></li>
+			</ul>
+			<div class="bgimg bgimg3">
+				<span class="hidd">이미지</span>
+				<div class="bgblack">
+					<span class="lobster">Story</span>
+				</div>
+			</div>
+		</div>
+		
+		<div class="imgR">
+			<p class="bigB">
+				‘컨텐츠의 가치와 창작자의 노력이<br>인정받을 수 있도록...’
+			</p>
+			<img src="images/img_daumwebtoon.png">
+			<p>
+				2003년 최초로 유료화를 시작한 다음웹툰 <br><br>
+				유료화로 인해 안정적 제작환경이 만들어지면서 한층 재밌고 감동적인 컨텐츠가 독자 여러분<br>
+				을 만날 수 있게 됐습니다. 2차사업 제작자와 투자자가 주목하는 오리지널 콘텐츠의 장이 되기<br>
+				까지 300여명의 작가님들이 발걸음을 함께 해주셨습니다. <br><br>
+				앞으로도 컨텐츠와 가치가 인정받을 수 있도록 다음웹툰이 힘쓰겠습니다.
+			</p>
+			<ul class="btn">
+				<li><a href="#">자세히 보기<i class="fa fa-angle-right" aria-hidden="true"></i></a></li>
+			</ul>
+			<div class="bgimg bgimg4">
+				<span class="hidd">이미지</span>
+				<div class="bgblack">
+					<span class="lobster">webtoon</span>
+				</div>
+			</div>
+		</div>
+		
+		<div class="imgL">
+			<p class="bigB">
+				‘다양한 이모티콘으로 <br>카카오 캐릭터 작가들과 함께 성장합니다.’
+			</p>
+			<img src="images/img_emoticon.png">
+			<p>
+				카카오톡 사용자 2명 중 1명이 사용하는 카카오 이모티콘은<br>
+				사람과 사람을 연결해 대화를 더욱 풍성하게 만듭니다.<br><br>
+				이제 더 많은 사람들과 다양한 곳에서<br>
+				카카오 이모티콘을 만나볼 수 있습니다.<br><br>
+				우리들의 새로운 언어 이모티콘
+			</p>
+			<ul class="btn">
+				<li><a href="#">자세히 보기<i class="fa fa-angle-right" aria-hidden="true"></i></a></li>
+				<li><a href="#">제안하러 가기<i class="fa fa-angle-right" aria-hidden="true"></i></a></li>
+			</ul>
+			<div class="bgimg bgimg5">
+				<span class="hidd">이미지</span>
+				<div class="bgblack">
+					<span class="lobster">friends</span>
+				</div>
+			</div>
+		</div>				
+	</section><!--컨텐츠03끝-->
+<!--컨텐츠04------------->
+<div class="transYu"><span class="hidd">노란색위</span></div>
+<div class="transYd"><span class="hidd">노란색아래</span></div>
+<section id="con04">
+	<div class="morM">
+	<h4>
+		파트너스<br>
+		<span class="yellow">채널</span>
+	</h4>
+	<a class="more" href="#">
+	<span class="text">READ MORE</span><i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+	<span class="circleS">
+	</span>
+	</a><!---->
+	</div>
+	
+	
+	<div class="kakaoF">
+		<img src="">
+		카카오는 파트너 분을 위하여 다양한 방식으로 소통의 채널을 운영하고 있습니다.<br>
+		아래 각 항목별로 등록하시면 담당자 검토 후 답변 드리도록 하겠습니다.
+	</div><!---->
+
+<div class="tables">
+	<article>
+		<i class="fa fa-info" aria-hidden="true"></i>
+		<strong>카카오 고객센터</strong>
+		<p>
+			개인정보 관련문의, 게시글, 신고 등<br>
+			카카오 서비스 관련 문의
+		</p>
+		<ul>
+			<li><a href="#">바로가기<i class="fa fa-angle-right" aria-hidden="true"></i></a></li>
+		</ul>
+	</article><!--1-->
+	<article>
+		<i class="fa fa-info" aria-hidden="true"></i>
+		<strong>다음 고객센터</strong>
+		<p>
+			개인정보 관련문의, 게시글, 신고 등<br>
+			카카오 서비스 관련 문의
+		</p>
+		<ul>
+			<li><a href="#">바로가기<i class="fa fa-angle-right" aria-hidden="true"></i></a></li>
+		</ul>
+	</article><!--2-->
+	<article>
+		<i class="fa fa-puzzle-piece" aria-hidden="true"></i>
+		<strong>광고 안내</strong>
+		<p>
+			카카오 광고 문의 및 제안
+		</p>
+		<ul>
+			<li><a href="#">바로가기<i class="fa fa-angle-right" aria-hidden="true"></i></a></li>
+		</ul>
+	</article><!--3-->
+	
+	<article>
+		<i class="fa fa-handshake-o" aria-hidden="true"></i>
+		<strong>제휴 제안</strong>
+		<p>
+			카카오 서비스 관련 사업 제휴 및 제안 안내
+		</p>
+		<ul>
+			<li><a href="#">바로가기<i class="fa fa-angle-right" aria-hidden="true"></i></a></li>
+		</ul>
+	</article><!--4-->
+	<article>
+		<i class="fa fa-handshake-o" aria-hidden="true"></i>
+		<strong>공익사업 제한</strong>
+		<p>
+			카카오와 함게 하는 공익 관련 사업에 대한<br>
+			 제휴 제안
+		</p>
+		<ul>
+			<li><a href="#">바로가기<i class="fa fa-angle-right" aria-hidden="true"></i></a></li>
+		</ul>
+	</article><!--5-->
+	<article>
+		<i class="fa fa-user-circle-o" aria-hidden="true"></i>
+		<strong>카카오 기업 윤리 센터</strong>
+		<p>
+			카카오 및 계열사 임직원의 비윤리적 행위애 대한<br>
+			제보 / 상담
+		</p>
+		<ul>
+			<li><a href="#">바로가기<i class="fa fa-angle-right" aria-hidden="true"></i></a></li>
+		</ul>
+	</article><!--6-->
+</div><!--테이블-->
+	
+	
+</section><!--컨텐츠04끝-->
+
+
+
+<footer>
+	<div id="fter">
+		<img src="images/footer_logo.png" title="" alt="동반성장 카카오 로고">
+		<address>
+			대표이사 임지훈 / 제주특별자치도 제주시 첨단로 242 | <a href="#">개인정보처리방침</a><br>
+			Copyright &copy; Kakao Corp. All rights reserved.
+		</address><!---->
+		
+			<ul class="site">
+				<li> <a href="#">관련 사이트 <i class="fa fa-angle-double-down" aria-hidden="true"></i></a>
+					<ul class="sub">
+						<li><a href="#">카카오</a></li>
+						<li><a href="#">fontawesome</a></li>
+						<li><a href="#">brusselsmuseums</a></li>
+					</ul>
+				</li>
+			</ul>
+			<ul class="lang">
+				<li><a href="#">language <i class="fa fa-angle-double-down" aria-hidden="true"></i></a>
+					<ul class="sub">
+						<li><a href="#">한국어</a></li>
+						<li><a href="#">English</a></li>
+						<li><a href="#">日本語</a></li>
+					</ul>
+				</li>
+			</ul>
+	</div>
+</footer><!--푸터끝-->
+</div><!--wrapper끝-->
+
+
+</body>
+</html>
